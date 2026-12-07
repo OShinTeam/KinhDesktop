@@ -38,7 +38,7 @@ const oshindRepo = "OshinTeam/OShinD"
 // oshindVersion 集成的 OShinD 版本。
 // OShinD 未导出自己的版本常量（cmd/cli 与 cmd/ffi 各自硬编码 "1.0.0"），
 // 这里与上游保持一致，升级引入的组件版本时同步更新。
-const oshindVersion = "1.0.0"
+const oshindVersion = "0.0.7-beta"
 
 var (
 	oshindEngineOnce sync.Once
